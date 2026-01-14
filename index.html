@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <title>Şans Oyunu</title>
+</head>
+<body style="text-align:center; font-family:sans-serif;">
+
+  <h1>🎲 Şans Oyunu</h1>
+  <p>1-dən 3-ə qədər rəqəm seç</p>
+
+  <button onclick="oyna(1)">1</button>
+  <button onclick="oyna(2)">2</button>
+  <button onclick="oyna(3)">3</button>
+
+  <h2 id="netice"></h2>
+
+  <script>
+    function oyna(secim) {
+      let random = Math.floor(Math.random() * 3) + 1;
+
+      if (secim === random) {
+        document.getElementById("netice").innerText = "🎉 Qazandın!";
+      } else {
+        document.getElementById("netice").innerText =
+          "❌ Uduzdun. Düzgün rəqəm: " + random;
+      }
+    }
+  </script>
+
+</body>
+</html>
